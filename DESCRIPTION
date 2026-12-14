@@ -1,0 +1,10 @@
+Package: sc2bin
+Title: Bins visiumhd-like counts from scRNA-seq data
+Version: 0.0.9
+Authors@R: 
+    person("Michael", "Lynch", , "michael.lynch@ul.ie", role = c("aut", "cre"))
+Description: Creates mixtures of cells from scRNA-seq data. Accepts target counts and relative proportions for an arbitrary number of cell types.
+License: GPL (>= 3)
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
